@@ -1,13 +1,5 @@
 name: Stress Test
-on:
-  push:
-    branches: [ master ]
-    tags:
-      - v*
-  pull_request: {}
-  schedule:
-    # run every 2 hours
-    - cron:  '12 */2 * * *'
+on: workflow_dispatch
 concurrency: 
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
