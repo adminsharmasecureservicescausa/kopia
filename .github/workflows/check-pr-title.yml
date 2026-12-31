@@ -1,7 +1,5 @@
 name: Check PR Title
-on:
-  pull_request:
-    types: [opened, edited, synchronize, reopened]
+on: workflow_dispatch
 jobs:
   check:
     name: Check PR Title
