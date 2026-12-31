@@ -1,12 +1,5 @@
 name: Provider Test
-on:
-  push:
-    branches: [ master, test/providers ]
-    tags:
-      - v*
-  schedule:
-    # run once per day
-    - cron:  '19 7 * * *'
+on: workflow_dispatch
 concurrency: 
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
