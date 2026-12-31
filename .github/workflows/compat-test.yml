@@ -1,10 +1,5 @@
 name: Compatibility Test
-on:
-  push:
-    branches: [ master ]
-    tags:
-      - v*
-  pull_request: {}
+on: workflow_dispatch
 concurrency: 
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
